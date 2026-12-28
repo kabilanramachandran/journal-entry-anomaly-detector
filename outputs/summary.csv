@@ -1,0 +1,15 @@
+counterparty,reference,date,amount_aed,z_score,possible_duplicate,flag
+Reclassifications,TXN-9110,2026-07-17,82666.12,7.7,False,True
+Accruals,TXN-9115,2026-05-28,48998.16,4.3,False,True
+Accruals,TXN-9049,2026-10-16,34858.84,2.88,False,True
+Accruals,TXN-9102,2026-09-13,32323.95,2.62,False,True
+Accruals,TXN-9007,2026-08-09,13052.92,0.68,True,True
+Accruals,TXN-9007,2026-08-09,13052.92,0.68,True,True
+Reclassifications,TXN-9014,2026-08-23,4563.35,-0.18,True,True
+Reclassifications,TXN-9014,2026-08-23,4563.35,-0.18,True,True
+Depreciation,TXN-9000,2026-05-03,1851.11,-0.45,True,True
+Depreciation,TXN-9000,2026-05-03,1851.11,-0.45,True,True
+Accruals,TXN-9021,2026-01-28,1542.0,-0.48,True,True
+Accruals,TXN-9021,2026-01-28,1542.0,-0.48,True,True
+Depreciation,TXN-9028,2026-12-04,812.22,-0.55,True,True
+Depreciation,TXN-9028,2026-12-04,812.22,-0.55,True,True
