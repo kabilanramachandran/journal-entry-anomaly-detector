@@ -61,6 +61,7 @@ def analyse_journal_entry_anomaly_detector():
              "Flags are review prompts, not findings — legitimate large or recurring payments will appear and should be cleared with evidence.",
              "Tune thresholds to the ledger: high-volume AP usually needs per-vendor baselines instead of one global mean."]
 
+    summary = summary.rename(columns={'z_score': 'amount_z_score', 'flag': 'review_flag'})
     return metrics, summary, notes
 
 

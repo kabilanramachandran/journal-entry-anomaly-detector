@@ -1,4 +1,4 @@
-counterparty,reference,date,amount_aed,z_score,possible_duplicate,flag
+counterparty,reference,date,amount_aed,amount_z_score,possible_duplicate,review_flag
 Reclassifications,TXN-9110,2026-07-17,82666.12,7.7,False,True
 Accruals,TXN-9115,2026-05-28,48998.16,4.3,False,True
 Accruals,TXN-9049,2026-10-16,34858.84,2.88,False,True
